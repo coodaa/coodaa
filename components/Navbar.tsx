@@ -48,10 +48,10 @@ export default function Navbar() {
         >
           <Link
             href="/"
-            className="font-bold text-lg tracking-tight transition-colors duration-500 text-accent"
+            className="font-bold text-xl tracking-tight transition-colors duration-500 text-fg"
             aria-label="coodaa — Startseite"
           >
-            coodaa
+            coodaa<span className="text-accent" aria-hidden="true">.</span>
           </Link>
 
           {/* Desktop */}
