@@ -37,7 +37,7 @@ const productions: Production[] = [
       '/img/theatre/peergynt/peergynt-jongynt.webp',
       '/img/theatre/peergynt/peergynt-maske.webp',
     ],
-    url: 'https://www.volksbuehne.berlin/de/repertoire/peer-gynt',
+    url: 'https://taz.de/Volksbuehne-in-Berlin/!6112826',
   },
   {
     id: 'aranya',
