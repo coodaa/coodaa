@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 
 const baseUrl = 'https://coodaa.de'
 const locales = ['de', 'en']
-const routes = ['', '/theater', '/web', '/about', '/contact']
+const routes = ['', '/theater', '/web', '/services', '/about', '/contact']
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return locales.flatMap(locale =>

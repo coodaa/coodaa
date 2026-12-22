@@ -16,6 +16,7 @@ export default function Navbar() {
   const links = [
     { href: '/theater', label: t('theater') },
     { href: '/web',     label: t('web')     },
+    { href: '/services', label: t('services') },
     { href: '/about',   label: t('about')   },
     { href: '/contact', label: t('contact') },
   ]

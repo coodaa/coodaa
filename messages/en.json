@@ -6,7 +6,8 @@
     "contact": "Contact",
     "open_menu": "Open menu",
     "close_menu": "Close menu",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "services": "Services"
   },
   "footer": {
     "imprint": "Legal Notice",
@@ -49,7 +50,6 @@
     "bio_heading_accent": "Berlin's cultural scene.",
     "bio_1": "As Technical Manager at the Berliner Festspiele, Gropius Bau and Volksbühne, I learned how these institutions work — what they need, what drives them, and what they can't afford.",
     "bio_2": "In 2022 I learned to code at Le Wagon Bootcamp in Berlin. Since then I've been building websites — focused on the world I know: culture, art, Berlin.",
-
     "bio_ai": "I use Claude daily at work — mostly for boilerplate, debugging and the boring parts. I still read every line before it goes live.",
     "contact_link": "Get in touch",
     "skills_label": "Technologies",
@@ -88,5 +88,48 @@
     "heading": "404",
     "text": "This page does not exist.",
     "link": "Back to home"
+  },
+  "services": {
+    "heading": "Services",
+    "description": "I come from theatre technology and I build websites. That turned into three offers — for cultural institutions, agencies and companies.",
+    "price_label": "Price",
+    "web": {
+      "title": "Websites with ongoing care",
+      "text": "Custom design and code, no website builder. Afterwards I take care of updates, texts and images so you don't have to.",
+      "items": [
+        "Design and development",
+        "Domain and email migration",
+        "SEO, imprint, privacy policy",
+        "Ongoing care, one contact person"
+      ],
+      "price": "from €2,500",
+      "price_note": "Care from €49 / month"
+    },
+    "events": {
+      "title": "Technical management for events",
+      "text": "For events, festivals and exhibitions: I bring all trades together, plan in AutoCAD and lead the build-up and take-down on site.",
+      "items": [
+        "Planning and feasibility",
+        "Coordinating all trades",
+        "Leading build-up and take-down",
+        "Contact person on site"
+      ],
+      "price": "from €580 / day",
+      "price_note": "Project flat rates possible"
+    },
+    "permits": {
+      "title": "Permit documentation",
+      "text": "Building and operation descriptions, seating and escape route plans for the building authority — so the inspection goes through.",
+      "items": [
+        "Building and operation description",
+        "Seating and escape route plans",
+        "Risk assessment",
+        "Coordination with authorities"
+      ],
+      "price": "from €600",
+      "price_note": "depending on scope"
+    },
+    "cta_heading": "Got a project? Let's talk.",
+    "cta_link": "Get in touch"
   }
 }

@@ -6,7 +6,8 @@
     "contact": "Kontakt",
     "open_menu": "Menü öffnen",
     "close_menu": "Menü schließen",
-    "skip": "Zum Inhalt springen"
+    "skip": "Zum Inhalt springen",
+    "services": "Leistungen"
   },
   "footer": {
     "imprint": "Impressum",
@@ -49,7 +50,6 @@
     "bio_heading_accent": "Berlins Kulturszene",
     "bio_1": "Als Technischer Leiter bei den Berliner Festspielen, im Gropius Bau und an der Volksbühne habe ich verstanden wie diese Häuser ticken — was sie brauchen, was sie bewegt, und was sie sich nicht leisten können.",
     "bio_2": "2022 habe ich beim Le Wagon Bootcamp in Berlin programmieren gelernt. Seitdem baue ich Websites — mit dem Fokus auf genau die Welt, die ich kenne: Kultur, Kunst, Berlin.",
-
     "bio_ai": "Ich nutze Claude täglich bei der Arbeit — vor allem für Boilerplate, Debugging und die langweiligen Teile. Jede Zeile Code schaue ich mir trotzdem an, bevor sie live geht.",
     "contact_link": "Schreib mir",
     "skills_label": "Technologien",
@@ -88,5 +88,48 @@
     "heading": "404",
     "text": "Diese Seite existiert nicht.",
     "link": "Zurück zur Startseite"
+  },
+  "services": {
+    "heading": "Leistungen",
+    "description": "Ich komme aus der Theatertechnik und baue Websites. Daraus sind drei Angebote entstanden — für Kulturinstitutionen, Agenturen und Unternehmen.",
+    "price_label": "Preis",
+    "web": {
+      "title": "Websites mit Betreuung",
+      "text": "Individuell gestaltet und programmiert, ohne Baukasten. Danach kümmere ich mich um Updates, Texte und Bilder, damit du es nicht musst.",
+      "items": [
+        "Design und Programmierung",
+        "Umzug von Domain und E-Mail",
+        "SEO, Impressum, Datenschutz",
+        "Betreuung mit festem Ansprechpartner"
+      ],
+      "price": "ab 2.500 €",
+      "price_note": "Betreuung ab 49 € / Monat"
+    },
+    "events": {
+      "title": "Technische Leitung für Events",
+      "text": "Für Veranstaltungen, Festivals und Ausstellungen: Ich bringe alle Gewerke zusammen, plane in AutoCAD und leite Auf- und Abbau vor Ort.",
+      "items": [
+        "Planung und Machbarkeit",
+        "Koordination der Gewerke",
+        "Leitung Auf- und Abbau",
+        "Ansprechpartner vor Ort"
+      ],
+      "price": "ab 580 € / Tag",
+      "price_note": "Pauschalen für Projekte möglich"
+    },
+    "permits": {
+      "title": "Genehmigungsunterlagen",
+      "text": "Bau- und Betriebsbeschreibungen, Bestuhlungs- und Rettungswegpläne für die Bauaufsicht — damit die Abnahme klappt.",
+      "items": [
+        "Bau- und Betriebsbeschreibung",
+        "Bestuhlungs- und Rettungswegpläne",
+        "Gefährdungsbeurteilung",
+        "Abstimmung mit den Behörden"
+      ],
+      "price": "ab 600 €",
+      "price_note": "je nach Umfang"
+    },
+    "cta_heading": "Du hast ein Projekt? Lass uns reden.",
+    "cta_link": "Schreib mir"
   }
 }
